@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>LOFT CITY | Aranžmani</title>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <meta content="" name="keywords">
+        <meta content="" name="description">
+        <link href="img/favicon.ico" rel="icon">
+        <link href="img/apple-favicon.png" rel="apple-touch-icon">
+        <link href="https://fonts.googleapis.com/css?family=Roboto+Slab:400,700|Raleway:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+        <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+        <link href="vendor/font-awesome/css/font-awesome.min.css" rel="stylesheet">
+        <link href="vendor/slick/slick.css" rel="stylesheet">
+        <link href="vendor/slick/slick-theme.css" rel="stylesheet">
+        <link href="vendor/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+        <link href="css/hover-style.css" rel="stylesheet">
+        <link href="css/style.css" rel="stylesheet">
+    </head>
+    <body>
+        <!-- Header Section Start -->
+        <header id="header">
+            <a href="index.html" class="logo"><img src="img/logo.png" alt="logo"></a>
+            <a href="#" id="userIcon" class="user-icon" style="position:absolute;right:25px;top:15px;z-index:10;">
+                <i class="fa fa-user" style="font-size:28px;color:#00CED1;"></i>
+            </a>
+            <div class="mobile-menu-btn"><i class="fa fa-bars"></i></div>
+            <nav class="main-menu top-menu">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="room.html">Apartments</a></li>
+                    <li><a href="amenities.html">Amenities</a></li>
+                    <li><a href="booking.html">Booking</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li style="float:right;margin-left:20px;"><a href="arrangements-sr.html" style="font-weight:bold;color:#00CED1;">SRP</a></li>
+                </ul>
+            </nav>
+        </header>
+        <!-- Header Section End -->
+
+        <div class="container" style="margin-top:40px; margin-bottom:40px;">
+            <div class="section-header">
+                <h2>Arrangements Overview</h2>
+                <p>Select a group, search, and sort arrangements.</p>
+            </div>
+            <div class="row mb-4">
+                <div class="col-md-4 mb-2">
+                    <label for="groupSelect">Choose group:</label>
+                    <select id="groupSelect" class="form-control">
+                        <option value="evropa">Europe</option>
+                        <option value="leto">Summer 2025</option>
+                        <option value="zima">Winter 2025</option>
+                    </select>
+                </div>
+                <div class="col-md-4 mb-2">
+                    <label for="searchInput">Search:</label>
+                    <input type="text" id="searchInput" class="form-control" placeholder="Search by name or price...">
+                </div>
+                <div class="col-md-4 mb-2">
+                    <label for="sortSelect">Sort:</label>
+                    <select id="sortSelect" class="form-control">
+                        <option value="name">By Name</option>
+                        <option value="price">By Price</option>
+                    </select>
+                </div>
+            </div>
+            <div id="arrangementsList" class="row"></div>
+        </div>
+
+        <!-- Footer Section Start -->
+        <div id="footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="social">
+                            <a href=""><li class="fa fa-instagram"></li></a>
+                            <a href=""><li class="fa fa-twitter"></li></a>
+                            <a href=""><li class="fa fa-facebook-f"></li></a>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <ul>
+                            <li><a href="">Home</a></li>
+                            <li><a href="">About</a></li>
+                            <li><a href="">Terms</a></li>
+                            <li><a href="">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-12">
+                        <p>Copyright &#169; <a href="https://htmlcodex.com">HTML Codex</a> All Rights Reserved.</p>
+                        <p>Template By <a href="https://htmlcodex.com">HTML Codex</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Footer Section End -->
+
+        <a href="#" class="back-to-top"><i class="fa fa-chevron-up"></i></a>
+
+        <!-- Vendor JavaScript File -->
+        <script src="vendor/jquery/jquery.min.js"></script>
+        <script src="vendor/jquery/jquery-migrate.min.js"></script>
+        <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+        <script src="vendor/easing/easing.min.js"></script>
+        <script src="vendor/stickyjs/sticky.js"></script>
+        <script src="vendor/superfish/hoverIntent.js"></script>
+        <script src="vendor/superfish/superfish.min.js"></script>
+        <script src="vendor/wow/wow.min.js"></script>
+        <script src="vendor/slick/slick.min.js"></script>
+        <script src="vendor/tempusdominus/js/moment.min.js"></script>
+        <script src="vendor/tempusdominus/js/moment-timezone.min.js"></script>
+        <script src="vendor/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+        <script src="js/arrangements.js"></script>
+        <script src="js/main.js"></script>
+    </body>
+    <script>
+        function checkUserIcon() {
+            var user = localStorage.getItem('currentUser');
+            var icon = document.getElementById('userIcon');
+            if (icon) {
+                icon.href = user ? 'mojnalog.html' : 'login.html';
+                icon.title = user ? 'Moj nalog' : 'Prijava';
+            }
+        }
+        checkUserIcon();
+    </script>
+</html>

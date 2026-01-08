@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="sr">
+    <head>
+        <meta charset="utf-8">
+        <title>LOFT CITY | Responzivni šablon za putovanja i turizam</title>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <meta content="" name="keywords">
+        <meta content="" name="description">
+
+        <!-- Favicons -->
+        <link href="img/favicon.ico" rel="icon">
+        <link href="img/apple-favicon.png" rel="apple-touch-icon">
+
+        <!-- Google Fonts -->
+        <link href="https://fonts.googleapis.com/css?family=Roboto+Slab:400,700|Raleway:100,200,300,400,500,600,700,800,900" rel="stylesheet"> 
+
+        <!-- Vendor CSS File -->
+        <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+        <link href="vendor/font-awesome/css/font-awesome.min.css" rel="stylesheet">
+        <link href="vendor/slick/slick.css" rel="stylesheet">
+        <link href="vendor/slick/slick-theme.css" rel="stylesheet">
+        <link href="vendor/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+        <!-- Glavni CSS fajl -->
+        <link href="css/hover-style.css" rel="stylesheet">
+        <link href="css/style.css" rel="stylesheet">
+    </head>
+
+    <body>
+        <!-- Početak Header sekcije -->
+        <header id="header">
+            <a href="index-sr.html" class="logo"><img src="img/logo.png" alt="logo"></a>
+            <a href="#" id="userIcon" class="user-icon" style="position:absolute;right:25px;top:15px;z-index:10;">
+                <i class="fa fa-user" style="font-size:28px;color:#00CED1;"></i>
+            </a>
+            <div class="mobile-menu-btn"><i class="fa fa-bars"></i></div>
+            <nav class="main-menu top-menu">
+                <ul>
+                    <li><a href="index-sr.html">Početna</a></li>
+                    <li><a href="about-sr.html">O nama</a></li>
+                    <li><a href="room-sr.html">Apartmani</a></li>
+                    <li><a href="amenities-sr.html">Sadržaji</a></li>
+                    <li class="active"><a href="booking-sr.html">Rezervacija</a></li>
+                    <li><a href="contact-sr.html">Kontakt</a></li>
+                    <li style="float:right;margin-left:20px;"><a href="booking.html" style="font-weight:bold;color:#00CED1;">ENG</a></li>
+                </ul>
+            </nav>
+        </header>
+        <!-- Kraj Header sekcije -->
+
+        <!-- Početak sekcije pretrage -->
+        <div id="search" style="background: #f2f2f2;">
+            <div class="container">
+                <div class="form-row">
+                    <form id="bookingSearchForm" class="row w-100 align-items-end" style="margin:0;">
+                        <div class="col-md-4 mb-2">
+                            <label for="groupSelect">Grupa aranžmana</label>
+                            <select id="groupSelect" class="form-control">
+                                <option value="evropa">Evropa</option>
+                                <option value="leto">Leto 2025</option>
+                                <option value="zima">Zima 2025</option>
+                            </select>
+                        </div>
+                        <div class="col-md-3 mb-2">
+                            <label for="searchInput">Pretraga</label>
+                            <input type="text" id="searchInput" class="form-control" placeholder="Pretraga po nazivu ili ceni...">
+                        </div>
+                        <div class="col-md-3 mb-2">
+                            <label for="sortSelect">Sortiraj</label>
+                            <select id="sortSelect" class="form-control">
+                                <option value="name">Po nazivu</option>
+                                <option value="price">Po ceni</option>
+                            </select>
+                        </div>
+                        <div class="col-md-2 mb-2 d-flex align-items-end">
+                            <button type="submit" class="btn btn-block btn-primary">Pretraži</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <!-- Kraj sekcije pretrage -->
+        
+        <!-- Početak sekcije rezervacije -->
+        <div id="booking">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Rezervacija apartmana</h2>
+                    <p>
+                        Rezervišite svoj idealan apartman u samo nekoliko klikova. Izaberite datume, aranžman i uživajte u jednostavnom procesu rezervacije sa Loft City-jem.
+                    </p>
+                </div>
+                <div class="row">
+                    <div class="col-12">
+                        <div class="booking-form">
+                            <div id="success"></div>
+                            <form name="sentMessage" id="bookingForm" novalidate="novalidate">
+                                <div id="userFields"></div>
+                                <div class="form-row">
+                                    <div class="control-group col-sm-6">
+                                        <label>Datum početka</label>
+                                        <input type="date" class="form-control" id="date-1" required="required" data-validation-required-message="Unesite datum početka" />
+                                        <p class="help-block text-danger"></p>
+                                    </div>
+                                    <div class="control-group col-sm-6">
+                                        <label>Datum kraja</label>
+                                        <input type="date" class="form-control" id="date-2" required="required" data-validation-required-message="Unesite datum kraja" />
+                                        <p class="help-block text-danger"></p>
+                                    </div>
+                                </div>
+                                <div class="control-group">
+                                    <label>Posebni zahtev</label>
+                                    <input type="text" class="form-control" id="request" placeholder="Npr. Poseban zahtev" required="required" data-validation-required-message="Unesite poseban zahtev" />
+                                    <p class="help-block text-danger"></p>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Kraj sekcije rezervacije -->
+        
+        <!-- Početak Footer sekcije -->
+        <div id="footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="social">
+                            <a href=""><li class="fa fa-instagram"></li></a>
+                            <a href=""><li class="fa fa-twitter"></li></a>
+                            <a href=""><li class="fa fa-facebook-f"></li></a>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <ul>
+                            <li><a href="">Početna</a></li>
+                            <li><a href="">O nama</a></li>
+                            <li><a href="">Uslovi</a></li>
+                            <li><a href="">Kontakt</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-12">
+                        <p>Copyright &#169; <a href="https://htmlcodex.com">HTML Codex</a> Sva prava zadržana.</p>
+						<p>Šablon izradio <a href="https://htmlcodex.com">HTML Codex</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Kraj Footer sekcije -->
+        
+        <a href="#" class="back-to-top"><i class="fa fa-chevron-up"></i></a>
+
+        <!-- Vendor JavaScript File -->
+        <script src="vendor/jquery/jquery.min.js"></script>
+        <script src="vendor/jquery/jquery-migrate.min.js"></script>
+        <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+        <script src="vendor/easing/easing.min.js"></script>
+        <script src="vendor/stickyjs/sticky.js"></script>
+        <script src="vendor/superfish/hoverIntent.js"></script>
+        <script src="vendor/superfish/superfish.min.js"></script>
+        <script src="vendor/wow/wow.min.js"></script>
+        <script src="vendor/slick/slick.min.js"></script>
+        <script src="vendor/tempusdominus/js/moment.min.js"></script>
+        <script src="vendor/tempusdominus/js/moment-timezone.min.js"></script>
+        <script src="vendor/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+        
+        <!-- Booking Javascript File -->
+        <script src="js/booking.js"></script>
+        <script src="js/jqBootstrapValidation.min.js"></script>
+  
+        <!-- Main Javascript File -->
+        <script src="js/main.js"></script>
+        <script>
+        // Prikaži polja za ime/email/mobilni samo ako korisnik NIJE ulogovan
+        document.addEventListener('DOMContentLoaded', function() {
+            var user = localStorage.getItem('currentUser');
+            var userFields = document.getElementById('userFields');
+            if (userFields) {
+                if (!user) {
+                    userFields.innerHTML = `
+                        <div class='form-row'>
+                            <div class='control-group col-sm-6'>
+                                <label>Ime</label>
+                                <input type='text' class='form-control' id='fname' placeholder='Npr. Marko' required='required' data-validation-required-message='Unesite ime' />
+                                <p class='help-block text-danger'></p>
+                            </div>
+                            <div class='control-group col-sm-6'>
+                                <label>Prezime</label>
+                                <input type='text' class='form-control' id='lname' placeholder='Npr. Petrović' required='required' data-validation-required-message='Unesite prezime' />
+                                <p class='help-block text-danger'></p>
+                            </div>
+                        </div>
+                        <div class='form-row'>
+                            <div class='control-group col-sm-6'>
+                                <label>Mobilni</label>
+                                <input type='text' class='form-control' id='mobile' placeholder='Npr. +381 60 123 4567' required='required' data-validation-required-message='Unesite broj mobilnog' />
+                                <p class='help-block text-danger'></p>
+                            </div>
+                            <div class='control-group col-sm-6'>
+                                <label>Email</label>
+                                <input type='email' class='form-control' id='email' placeholder='Npr. email@primer.com' required='required' data-validation-required-message='Unesite email adresu' />
+                                <p class='help-block text-danger'></p>
+                            </div>
+                        </div>
+                    `;
+                } else {
+                    userFields.innerHTML = '';
+                }
+            }
+        });
+        </script>
+        <script>
+        // Dodaj logiku za rezervaciju
+        document.addEventListener('DOMContentLoaded', function() {
+            var bookingForm = document.getElementById('bookingForm');
+            if (!bookingForm) return;
+            bookingForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                var user = localStorage.getItem('currentUser');
+                var form = e.target;
+                var arrangementName = form.querySelector('input#request')?.value?.trim() || 'Aranžman';
+                var start = form.querySelector('input#date-1')?.value || '';
+                var end = form.querySelector('input#date-2')?.value || '';
+                if (!start || !end) {
+                    alert('Unesite datume početka i kraja!');
+                    return;
+                }
+                if (!user) {
+                    // Ako nije ulogovan, traži i ime/email/mobilni
+                    var name = form.querySelector('input#fname')?.value || '';
+                    var lname = form.querySelector('input#lname')?.value || '';
+                    var mobile = form.querySelector('input#mobile')?.value || '';
+                    var email = form.querySelector('input#email')?.value || '';
+                    if (!name || !lname || !mobile || !email) {
+                        alert('Popunite sva polja!');
+                        return;
+                    }
+                    // Možeš ovde dodati logiku za "gostujuću" rezervaciju
+                    alert('Morate biti prijavljeni da biste rezervisali.');
+                    window.location.href = 'login-sr.html';
+                    return;
+                }
+                // Ako je ulogovan, upiši rezervaciju sa izabranim datumima
+                var reservation = {
+                    user: user,
+                    name: arrangementName,
+                    start: start,
+                    end: end,
+                    created: new Date().toISOString()
+                };
+                var reservations = JSON.parse(localStorage.getItem('reservations')||'[]');
+                reservations.push(reservation);
+                localStorage.setItem('reservations', JSON.stringify(reservations));
+                alert('Rezervacija uspešno sačuvana!');
+                window.location.href = 'mojnalog-sr.html';
+            });
+        });
+        </script>
+        <script>
+        document.getElementById('bookingSearchForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const group = document.getElementById('groupSelect').value;
+            const search = document.getElementById('searchInput').value;
+            const sort = document.getElementById('sortSelect').value;
+            // Dodaj i datume ako postoje
+            const start = document.getElementById('date-1')?.value || '';
+            const end = document.getElementById('date-2')?.value || '';
+            let url = `arrangements-sr.html?group=${encodeURIComponent(group)}&search=${encodeURIComponent(search)}&sort=${encodeURIComponent(sort)}`;
+            if (start) url += `&start=${encodeURIComponent(start)}`;
+            if (end) url += `&end=${encodeURIComponent(end)}`;
+            window.location.href = url;
+        });
+        </script>
+    </body>
+    <script>
+        function checkUserIcon() {
+            var user = localStorage.getItem('currentUser');
+            var icon = document.getElementById('userIcon');
+            if (icon) {
+                icon.href = user ? 'mojnalog-sr.html' : 'login-sr.html';
+                icon.title = user ? 'Moj nalog' : 'Prijava';
+            }
+        }
+        checkUserIcon();
+    </script>
+</html>

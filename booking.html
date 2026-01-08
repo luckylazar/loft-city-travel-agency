@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>LOFT CITY | Responsive Travel & Tourism Template</title>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <meta content="" name="keywords">
+        <meta content="" name="description">
+
+        <!-- Favicons -->
+        <link href="img/favicon.ico" rel="icon">
+        <link href="img/apple-favicon.png" rel="apple-touch-icon">
+
+        <!-- Google Fonts -->
+        <link href="https://fonts.googleapis.com/css?family=Roboto+Slab:400,700|Raleway:100,200,300,400,500,600,700,800,900" rel="stylesheet"> 
+
+        <!-- Vendor CSS File -->
+        <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+        <link href="vendor/font-awesome/css/font-awesome.min.css" rel="stylesheet">
+        <link href="vendor/slick/slick.css" rel="stylesheet">
+        <link href="vendor/slick/slick-theme.css" rel="stylesheet">
+        <link href="vendor/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+        <!-- Main Stylesheet File -->
+        <link href="css/hover-style.css" rel="stylesheet">
+        <link href="css/style.css" rel="stylesheet">
+    </head>
+
+    <body>
+        <!-- Header Section Start -->
+        <header id="header">
+            <a href="index.html" class="logo"><img src="img/logo.png" alt="logo"></a>
+            <a href="#" id="userIcon" class="user-icon" style="position:absolute;right:25px;top:15px;z-index:10;">
+                <i class="fa fa-user" style="font-size:28px;color:#00CED1;"></i>
+            </a>
+            <div class="mobile-menu-btn"><i class="fa fa-bars"></i></div>
+            <nav class="main-menu top-menu">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="room.html">Apartments</a></li>
+                    <li><a href="amenities.html">Amenities</a></li>
+                    <li class="active"><a href="booking.html">Booking</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li style="float:right;margin-left:20px;"><a href="booking-sr.html" style="font-weight:bold;color:#00CED1;">SRP</a></li>
+                </ul>
+            </nav>
+        </header>
+        <!-- Header Section End -->
+
+        <!-- Search Section Start -->
+        <div id="search" style="background: #f2f2f2;">
+            <div class="container">
+                <div class="form-row">
+                    <form id="bookingSearchForm" class="row w-100 align-items-end" style="margin:0;">
+                        <div class="col-md-4 mb-2">
+                            <label for="groupSelect">Arrangement Group</label>
+                            <select id="groupSelect" class="form-control">
+                                <option value="evropa">Europe</option>
+                                <option value="leto">Summer 2025</option>
+                                <option value="zima">Winter 2025</option>
+                            </select>
+                        </div>
+                        <div class="col-md-3 mb-2">
+                            <label for="searchInput">Search</label>
+                            <input type="text" id="searchInput" class="form-control" placeholder="Search by name or price...">
+                        </div>
+                        <div class="col-md-3 mb-2">
+                            <label for="sortSelect">Sort</label>
+                            <select id="sortSelect" class="form-control">
+                                <option value="name">By Name</option>
+                                <option value="price">By Price</option>
+                            </select>
+                        </div>
+                        <div class="col-md-2 mb-2 d-flex align-items-end">
+                            <button type="submit" class="btn btn-block btn-primary">Search</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <!-- Search Section End -->
+        
+        <!-- Booking Section Start -->
+        <div id="booking">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Room Booking</h2>
+                    <p>
+                        Book your ideal apartment in just a few clicks. Select your dates, choose your arrangement, and enjoy a smooth reservation process with Loft City.
+                    </p>
+                </div>
+                <div class="row">
+                    <div class="col-12">
+                        <div class="booking-form">
+                            <div id="success"></div>
+                            <form name="sentMessage" id="bookingForm" novalidate="novalidate">
+                                <div id="userFields"></div>
+                                <div class="form-row">
+                                    <div class="control-group col-sm-6">
+                                        <label>Start Date</label>
+                                        <input type="date" class="form-control" id="date-1" required="required" data-validation-required-message="Unesite datum početka" />
+                                        <p class="help-block text-danger"></p>
+                                    </div>
+                                    <div class="control-group col-sm-6">
+                                        <label>End Date</label>
+                                        <input type="date" class="form-control" id="date-2" required="required" data-validation-required-message="Unesite datum kraja" />
+                                        <p class="help-block text-danger"></p>
+                                    </div>
+                                </div>
+                                <!-- <div class="form-row">
+                                    <div class="control-group col-sm-6">
+                                        <label>Check-In</label>
+                                        <input type="text" class="form-control datetimepicker-input" id="date-1" data-toggle="datetimepicker" data-target="#date-1" placeholder="E.g. MM/DD/YYYY" required="required" data-validation-required-message="Please enter date"/>
+                                        <p class="help-block text-danger"></p>
+                                    </div>
+                                    <div class="control-group col-sm-6">
+                                        <label>Check-Out</label>
+                                        <input type="text" class="form-control datetimepicker-input" id="date-2" data-toggle="datetimepicker" data-target="#date-2" placeholder="E.g. MM/DD/YYYY" required="required" data-validation-required-message="Please enter date"/>
+                                        <p class="help-block text-danger"></p>
+                                    </div>
+                                </div> -->
+                                <!-- <div class="form-row">
+                                    <div class="control-group col-sm-6">
+                                        <label>Adult</label>
+                                        <select class="custom-select" id="adult" required="required" data-validation-required-message="Please select one"/>
+                                            <option value="0">0</option>
+                                            <option value="1">1</option>
+                                            <option value="2">2</option>
+                                            <option value="3">3</option>
+                                            <option value="4">4</option>
+                                            <option value="5">5</option>
+                                            <option value="6">6</option>
+                                            <option value="7">7</option>
+                                            <option value="8">8</option>
+                                            <option value="9">9</option>
+                                            <option value="10">10</option>
+                                        </select>
+                                        <p class="help-block text-danger"></p>
+                                    </div>
+                                    <div class="control-group col-sm-6">
+                                        <label>Kid</label>
+                                        <select class="custom-select" id="kid" required="required" data-validation-required-message="Please select one"/>
+                                            <option value="0">0</option>
+                                            <option value="1">1</option>
+                                            <option value="2">2</option>
+                                            <option value="3">3</option>
+                                            <option value="4">4</option>
+                                            <option value="5">5</option>
+                                            <option value="6">6</option>
+                                            <option value="7">7</option>
+                                            <option value="8">8</option>
+                                            <option value="9">9</option>
+                                            <option value="10">10</option>
+                                        </select>
+                                        <p class="help-block text-danger"></p>
+                                    </div>
+                                </div> -->
+                                <div class="control-group">
+                                    <label>Special Request</label>
+                                    <input type="text" class="form-control" id="request" placeholder="E.g. Special Request" required="required" data-validation-required-message="Please enter your special request" />
+                                    <p class="help-block text-danger"></p>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Booking Section End -->
+        
+        <!-- Footer Section Start -->
+        <div id="footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="social">
+                            <a href=""><li class="fa fa-instagram"></li></a>
+                            <a href=""><li class="fa fa-twitter"></li></a>
+                            <a href=""><li class="fa fa-facebook-f"></li></a>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <ul>
+                            <li><a href="">Home</a></li>
+                            <li><a href="">About</a></li>
+                            <li><a href="">Terms</a></li>
+                            <li><a href="">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-12">
+                        <p>Copyright &#169; <a href="https://htmlcodex.com">HTML Codex</a> All Rights Reserved.</p>
+						<p>Template By <a href="https://htmlcodex.com">HTML Codex</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Footer Section End -->
+        
+        <a href="#" class="back-to-top"><i class="fa fa-chevron-up"></i></a>
+
+        <!-- Vendor JavaScript File -->
+        <script src="vendor/jquery/jquery.min.js"></script>
+        <script src="vendor/jquery/jquery-migrate.min.js"></script>
+        <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+        <script src="vendor/easing/easing.min.js"></script>
+        <script src="vendor/stickyjs/sticky.js"></script>
+        <script src="vendor/superfish/hoverIntent.js"></script>
+        <script src="vendor/superfish/superfish.min.js"></script>
+        <script src="vendor/wow/wow.min.js"></script>
+        <script src="vendor/slick/slick.min.js"></script>
+        <script src="vendor/tempusdominus/js/moment.min.js"></script>
+        <script src="vendor/tempusdominus/js/moment-timezone.min.js"></script>
+        <script src="vendor/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+        
+        <!-- Booking Javascript File -->
+        <script src="js/booking.js"></script>
+        <script src="js/jqBootstrapValidation.min.js"></script>
+  
+        <!-- Main Javascript File -->
+        <script src="js/main.js"></script>
+        <script>
+        // Prikaži polja za ime/email/mobilni samo ako korisnik NIJE ulogovan
+        document.addEventListener('DOMContentLoaded', function() {
+            var user = localStorage.getItem('currentUser');
+            var userFields = document.getElementById('userFields');
+            if (userFields) {
+                if (!user) {
+                    userFields.innerHTML = `
+                        <div class='form-row'>
+                            <div class='control-group col-sm-6'>
+                                <label>First Name</label>
+                                <input type='text' class='form-control' id='fname' placeholder='E.g. John' required='required' data-validation-required-message='Please enter first name' />
+                                <p class='help-block text-danger'></p>
+                            </div>
+                            <div class='control-group col-sm-6'>
+                                <label>Last Name</label>
+                                <input type='text' class='form-control' id='lname' placeholder='E.g. Sina' required='required' data-validation-required-message='Please enter last name' />
+                                <p class='help-block text-danger'></p>
+                            </div>
+                        </div>
+                        <div class='form-row'>
+                            <div class='control-group col-sm-6'>
+                                <label>Mobile</label>
+                                <input type='text' class='form-control' id='mobile' placeholder='E.g. +1 234 567 8900' required='required' data-validation-required-message='Please enter your mobile number' />
+                                <p class='help-block text-danger'></p>
+                            </div>
+                            <div class='control-group col-sm-6'>
+                                <label>Email</label>
+                                <input type='email' class='form-control' id='email' placeholder='E.g. email@example.com' required='required' data-validation-required-message='Please enter your email' />
+                                <p class='help-block text-danger'></p>
+                            </div>
+                        </div>
+                    `;
+                } else {
+                    userFields.innerHTML = '';
+                }
+            }
+        });
+        </script>
+        <script>
+        // Dodaj logiku za rezervaciju
+        document.addEventListener('DOMContentLoaded', function() {
+            var bookingForm = document.querySelector('.login-form form, form#bookingForm, form');
+            if (!bookingForm) return;
+            bookingForm.addEventListener('submit', function(e) {
+                var btn = e.submitter || document.activeElement;
+                if (btn && btn.id === 'bookingButton') {
+                    e.preventDefault();
+                    var user = localStorage.getItem('currentUser');
+                    var form = e.target;
+                    var arrangementName = form.querySelector('input#request')?.value?.trim() || 'Aranžman';
+                    var start = form.querySelector('input#date-1')?.value || '';
+                    var end = form.querySelector('input#date-2')?.value || '';
+                    if (!start || !end) {
+                        alert('Unesite datume početka i kraja!');
+                        return;
+                    }
+                    if (!user) {
+                        // Ako nije ulogovan, traži i ime/email/mobilni
+                        var name = form.querySelector('input#fname')?.value || '';
+                        var lname = form.querySelector('input#lname')?.value || '';
+                        var mobile = form.querySelector('input#mobile')?.value || '';
+                        var email = form.querySelector('input#email')?.value || '';
+                        if (!name || !lname || !mobile || !email) {
+                            alert('Popunite sva polja!');
+                            return;
+                        }
+                        // Možeš ovde dodati logiku za "gostujuću" rezervaciju
+                        alert('Morate biti prijavljeni da biste rezervisali.');
+                        window.location.href = 'login.html';
+                        return;
+                    }
+                    // Ako je ulogovan, upiši rezervaciju sa izabranim datumima
+                    var reservation = {
+                        user: user,
+                        name: arrangementName,
+                        start: start,
+                        end: end,
+                        created: new Date().toISOString()
+                    };
+                    var reservations = JSON.parse(localStorage.getItem('reservations')||'[]');
+                    reservations.push(reservation);
+                    localStorage.setItem('reservations', JSON.stringify(reservations));
+                    alert('Rezervacija uspešno sačuvana!');
+                    window.location.href = 'mojnalog.html';
+                }
+            }, true);
+        });
+        </script>
+        <script>
+        document.getElementById('bookingSearchForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const group = document.getElementById('groupSelect').value;
+            const search = document.getElementById('searchInput').value;
+            const sort = document.getElementById('sortSelect').value;
+            // Dodaj i datume ako postoje
+            const start = document.getElementById('date-1')?.value || '';
+            const end = document.getElementById('date-2')?.value || '';
+            let url = `arrangements.html?group=${encodeURIComponent(group)}&search=${encodeURIComponent(search)}&sort=${encodeURIComponent(sort)}`;
+            if (start) url += `&start=${encodeURIComponent(start)}`;
+            if (end) url += `&end=${encodeURIComponent(end)}`;
+            window.location.href = url;
+        });
+        </script>
+    </body>
+    <script>
+        function checkUserIcon() {
+            var user = localStorage.getItem('currentUser');
+            var icon = document.getElementById('userIcon');
+            if (icon) {
+                icon.href = user ? 'mojnalog.html' : 'login.html';
+                icon.title = user ? 'Moj nalog' : 'Prijava';
+            }
+        }
+        checkUserIcon();
+    </script>
+</html>
